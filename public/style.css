@@ -1,0 +1,159 @@
+/* ===== Global Styles ===== */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    background-color: #fffaf3;
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: #4b2c20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffe6c1;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    background: url('https://source.unsplash.com/1600x600/?cafe,coffee') center/cover no-repeat;
+    text-align: center;
+    color: black;
+    padding: 120px 20px;
+    background-image: url('/img/background1.jpeg');
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #ffb84d;
+    color: #4b2c20;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero .btn:hover {
+    background-color: #ffd480;
+}
+
+/* ===== Menu Section ===== */
+.menu {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.menu .item {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.menu .item:hover {
+    transform: scale(1.03);
+}
+
+.menu img {
+    width: 100%;
+    border-radius: 10px;
+    
+}
+
+.menu h3 {
+    margin: 10px 0 5px;
+}
+
+.menu span {
+    color: #4b2c20;
+    font-weight: bold;
+}
+
+/* ===== About Section ===== */
+.about {
+    background-color: #fff3e0;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input, .contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact button {
+    background-color: #4b2c20;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #6f3c26;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #4b2c20;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.9rem;
+}
